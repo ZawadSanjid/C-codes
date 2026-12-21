@@ -44,7 +44,7 @@ int main()
             multiplication[i][j] = a[i][j] * b[i][j];
             cout << multiplication[i][j] << " ";
         }
-        cout << endl;}
+        cout << endl;} 
 
 }
 
