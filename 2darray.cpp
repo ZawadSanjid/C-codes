@@ -23,6 +23,4 @@ float a[row][coloumn],sum,average;
     average=sum/(row*coloumn);
     cout<<"summation of numbers: "<<sum<<endl;
     cout<<"average of numbers: "<<average<<endl;
-
-
 }
