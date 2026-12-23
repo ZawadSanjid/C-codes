@@ -35,9 +35,6 @@ int main()
         {
             cout << "The 2nd smallest number is: " << e << endl;
         }
-
-
-
     return 0;
 }
 
