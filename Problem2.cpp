@@ -21,7 +21,6 @@ int main() {
         cout << "Attendance Percentage: " << attendance_percentage <<endl;
         cout << "The student is not allowed to sit for the exam due to low attendance"<<endl;
     }
-
     return 0;
 }
 
