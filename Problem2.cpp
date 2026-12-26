@@ -11,8 +11,6 @@ int main() {
     cin >> attended_classes;
 
     attendance_percentage=((attended_classes) / total_classes)*100;
-
-
     if (attendance_percentage >= 80) {
         cout << "Attendance Percentage: " << attendance_percentage <<endl;
         cout << "The student is allowed to sit for the exam"<<endl;}
