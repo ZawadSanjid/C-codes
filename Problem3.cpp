@@ -32,7 +32,6 @@ int main() {
         default:
             cout << "Invalid input. Please enter S, M, or T." << endl;
     }
-
     return 0;
 }
 
