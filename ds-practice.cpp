@@ -23,7 +23,6 @@ int main() {
             right = mid - 1;
         }
     }
-
     if (found) {
         cout << "Element found at index " << index << endl;
     } else {
